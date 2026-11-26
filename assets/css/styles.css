@@ -17,8 +17,8 @@ body h5 {
 .navbar{
     background-color: black;
     position: fixed;
-    width: 100vw;
-    z-index:1;
+    width: 100%;
+    z-index: 10;
 }
 
 .navbar-brand{
@@ -34,16 +34,23 @@ body h5 {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    height: 100vh;
+    min-height: 100vh;
     position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 4rem;
+}
+
+#Hero-Section::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.7));
 }
 
 #Hero-Section div{
-    position: absolute;
-    bottom: 5px;
-    left: 0;
-    right: 0;
-    margin: auto;
+    position: relative;
+    z-index: 1;
 }
 
 .hero-line{
@@ -52,17 +59,17 @@ body h5 {
 }
 
 #Hero-Section h1 {
-    font-family:"Oswald";
-    font-size: 72;
-
+    font-family: "Oswald";
+    font-size: clamp(3rem, 10vw, 6rem);
+    margin-bottom: 0;
 }
 
-#Hero-Section h1:first-child{
+#Hero-Section h1:first-of-type{
     font-weight: 200;
 }
 
-#Hero-Section h1:last-child{
-    font-weight: 900;
+#Hero-Section h1:last-of-type{
+    font-weight: 700;
 }
 
 /*Sobre-Mi*/
