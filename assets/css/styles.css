@@ -323,92 +323,6 @@ ul {
   font-size: 0.92rem;
 }
 
-.cv-card {
-  display: grid;
-  grid-template-columns: minmax(250px, 0.78fr) minmax(0, 1.22fr);
-  gap: clamp(1.5rem, 5vw, 3.5rem);
-  align-items: center;
-  padding: clamp(1.5rem, 5vw, 3rem);
-  border: 1px solid var(--line);
-  border-radius: 26px;
-  background: var(--surface-soft);
-  box-shadow: var(--shadow);
-}
-
-.cv-preview {
-  position: relative;
-  display: grid;
-  place-items: center;
-  padding: 2rem 1rem 3rem;
-  border-radius: 20px;
-  background: linear-gradient(145deg, #dbe7e4, #edf3f7);
-}
-
-.cv-preview img {
-  width: min(100%, 320px);
-  border-radius: 10px;
-  box-shadow: 0 24px 55px rgba(9, 20, 38, 0.24);
-}
-
-.cv-preview-label {
-  position: absolute;
-  bottom: 1rem;
-  left: 50%;
-  padding: 0.35rem 0.75rem;
-  border-radius: 999px;
-  background: rgba(8, 17, 31, 0.88);
-  color: #d1fae5;
-  font-size: 0.75rem;
-  font-weight: 700;
-  transform: translateX(-50%);
-  white-space: nowrap;
-}
-
-.cv-content h2 {
-  margin-bottom: 0.85rem;
-  font-size: clamp(1.9rem, 4vw, 2.8rem);
-  font-weight: 800;
-}
-
-.cv-lead {
-  margin-bottom: 1.1rem;
-  color: #344154;
-  font-size: 1.03rem;
-}
-
-.cv-highlights {
-  display: grid;
-  gap: 0.6rem;
-  margin-bottom: 1.25rem;
-  padding: 0;
-  list-style: none;
-}
-
-.cv-highlights li {
-  position: relative;
-  padding-left: 1.7rem;
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
-.cv-highlights li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  top: 0;
-  color: var(--accent);
-  font-weight: 800;
-}
-
-.cv-meta {
-  margin-bottom: 0;
-  color: var(--muted);
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
 .section {
   padding: 5.5rem 0;
 }
@@ -837,13 +751,8 @@ ul {
 
 @media (max-width: 900px) {
   .profile-grid,
-  .cv-card,
   .contact-card {
     grid-template-columns: 1fr;
-  }
-
-  .cv-preview img {
-    max-width: 280px;
   }
 
   .skill-grid,
@@ -935,14 +844,8 @@ ul {
   .site-header,
   .hero-actions,
   .contact-actions,
-  .cv-preview,
   .skip-link {
     display: none;
-  }
-
-  .cv-card {
-    display: block;
-    padding: 0;
   }
 
   body {
@@ -977,7 +880,6 @@ ul {
   .info-card,
   .timeline-card,
   .fact,
-  .cv-card,
   .project-card,
   .contact-card {
     break-inside: avoid;
