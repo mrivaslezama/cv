@@ -1,231 +1,308 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Miguel Rivas - Profesional bilingüe de administración y soporte IT. Linux, Python, SQL, web. La Serena, Chile.">
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>Miguel Rivas | Bilingual Admin &amp; IT Support</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Miguel Rivas Lezama: profesional bilingüe de administración y soporte IT con experiencia en Linux, Python, SQL, documentación y operaciones.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mrivaslezama.github.io/cv/">
+  <meta property="og:title" content="Miguel Rivas | Bilingual Admin &amp; IT Support">
+  <meta property="og:description" content="Portafolio y CV de Miguel Rivas: administración bilingüe, soporte IT, Linux, Python, SQL y proyectos web.">
+  <meta property="og:locale" content="es_CL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Miguel Rivas | Bilingual Admin &amp; IT Support">
+  <meta name="twitter:description" content="Administración bilingüe, soporte IT, Linux, Python, SQL y proyectos web.">
+  <link rel="canonical" href="https://mrivaslezama.github.io/cv/">
+  <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Miguel Rivas | Bilingual Admin &amp; IT Support</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Miguel Rivas Lezama",
+      "url": "https://mrivaslezama.github.io/cv/",
+      "email": "mailto:mrivaslezama@gmail.com",
+      "jobTitle": "Bilingual Administrative & IT Support Professional",
+      "description": "Profesional bilingüe de administración y soporte IT con experiencia en Linux, Python, SQL, documentación y operaciones.",
+      "knowsAbout": ["Linux", "Bash", "Python", "SQL", "PostgreSQL", "HTML", "CSS", "JavaScript", "Git", "Administración", "Soporte IT"],
+      "sameAs": [
+        "https://www.linkedin.com/in/miguel-rivas-6839b421/",
+        "https://github.com/mrivaslezama"
+      ]
+    }
+  </script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark">
-    <div class="container">
-      <a class="navbar-brand" href="#Hero-Section">MR</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#Sobre-Mi">Perfil</a></li>
-          <li class="nav-item"><a class="nav-link" href="#Experiencia">Experiencia</a></li>
-          <li class="nav-item"><a class="nav-link" href="#Proyectos">Proyectos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#Contacto">Contacto</a></li>
-          <li class="nav-item"><a class="nav-link" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener">Ver CV</a></li>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Miguel Rivas, ir al inicio">
+        <span class="brand-mark">MR</span>
+        <span class="brand-text">Miguel Rivas</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#perfil">Perfil</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="nav-cta" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener noreferrer">Ver CV</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="eyebrow hero-eyebrow">Disponible para roles remotos</p>
+        <h1 id="hero-title">Miguel Rivas</h1>
+        <p class="hero-role">Bilingual Administrative &amp; IT Support Professional</p>
+        <p class="hero-copy">Operación, documentación y soporte técnico bilingüe con base en Linux, Python, SQL y desarrollo web.</p>
+        <ul class="hero-tags" aria-label="Especialidades principales">
+          <li>Linux</li>
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Git</li>
+          <li>Web</li>
         </ul>
-      </div>
-    </div>
-</nav>
-
-<header id="Hero-Section">
-  <div class="container text-center text-white">
-    <h1>MIGUEL</h1>
-    <h1>RIVAS</h1>
-    <p class="lead mt-3">Bilingual Administrative &amp; IT Support Professional</p>
-    <p class="mb-4">Linux · Python · SQL · Web &nbsp;|&nbsp; La Serena, Chile · Remoto</p>
-    <a class="btn btn-light me-2" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener">Descargar CV</a>
-    <a class="btn btn-outline-light me-2" href="#Proyectos">Ver proyectos</a>
-    <a class="btn btn-outline-light" href="https://www.linkedin.com/in/miguel-rivas-6839b421/" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
-</header>
-
-<section id="Sobre-Mi" class="pt-5 pb-4 container">
-    <div class="text-center">
-        <h1 class="fw-bold text-uppercase">Perfil</h1>
-        <hr class="opacity-100 mx-auto w-25">
-        <p class="mt-4">
-          Profesional bilingüe (español nativo, inglés C2) con más de 8 años en compras,
-          inventario, documentación y atención a clientes y proveedores. Hoy trabajo a diario
-          con Linux, Python, SQL y Git: diseñé una base de datos PostgreSQL para control de
-          inventario, completé un bootcamp de Ruby on Rails y publicé varios proyectos web.
-        </p>
-        <p>
-          Busco roles de <strong>soporte TI bilingüe</strong>, <strong>asistente ejecutivo u
-          operaciones</strong>, <strong>administrador Linux junior</strong> o
-          <strong>QA automation assistant</strong>, donde la disciplina de procesos y la
-          documentación sean tan importantes como la tecnología.
-        </p>
-    </div>
-    <div class="row pt-3 text-center">
-      <div class="col-12 col-md-6">
-        <h5 class="fw-bold">Habilidades</h5>
-        <p>Linux (CLI, bash), Python, SQL / PostgreSQL, HTML, CSS, JavaScript, Git, Jekyll y Hugo.</p>
-        <p>Compras, inventario, Excel, documentación bilingüe, atención al cliente y proveedores.</p>
-      </div>
-      <div class="col-12 col-md-6">
-        <h5 class="fw-bold">Formación y certificaciones</h5>
-        <p>Licenciado en Ciencias Políticas y Administrativas (2007). Estudios de maestría en RRHH.</p>
-        <p>Arch Linux desde Cero (S4vitar, 2026) · Ruby on Rails (Talento Digital para Chile, 2025) · Inglés C2 (EF SET, 2023).</p>
-      </div>
-    </div>
-</section>
-
-<section id="Experiencia" class="py-5 container text-center">
-    <div>
-        <h1 class="fw-bold text-uppercase">Experiencia</h1>
-        <hr class="opacity-100 mx-auto w-25">
-    </div>
-    <div class="row pt-4 text-start">
-        <article class="col-12 col-md-6 mb-4">
-            <h4>Asistente Administrativo – Vendedor</h4>
-            <p class="text-muted mb-1">Ferretería Tuferrexpress · La Serena · 2021–2022</p>
-            <ul>
-              <li>Diseñé y mantuve una base de datos SQL/PostgreSQL para inventario, centralizando registros de stock.</li>
-              <li>Atención a clientes y proveedores en español e inglés.</li>
-              <li>Gestión administrativa, ventas y seguimiento de documentación comercial.</li>
-            </ul>
-        </article>
-        <article class="col-12 col-md-6 mb-4">
-            <h4>Encargado de Compras</h4>
-            <p class="text-muted mb-1">Hospital Central “Dr. Pedro Emilio Carrillo” · Venezuela · 2014–2018</p>
-            <ul>
-              <li>Gestión de compras e inventario, análisis de precios y órdenes de compra.</li>
-              <li>Seguimiento con proveedores y elaboración de informes de servicio.</li>
-            </ul>
-        </article>
-        <article class="col-12 col-md-6 mb-4">
-            <h4>Vendedor – Reponedor</h4>
-            <p class="text-muted mb-1">Easy · Región Metropolitana · 2019–2021</p>
-            <ul>
-              <li>Corte y medición de paneles según especificaciones del cliente.</li>
-              <li>Lectura e interpretación de órdenes y planos de proyecto.</li>
-            </ul>
-        </article>
-        <article class="col-12 col-md-6 mb-4">
-            <h4>Asistente Administrativo de Planificación</h4>
-            <p class="text-muted mb-1">UNES · Caracas · 2011–2012</p>
-            <ul>
-              <li>Seguimiento de actividades académicas y rendiciones de cuenta.</li>
-              <li>Gestión de órdenes de compra y solicitudes de adquisición.</li>
-            </ul>
-        </article>
-    </div>
-</section>
-
-<section id="Stack" class="py-4 bg-light">
-    <div class="container text-center">
-        <h2 class="fw-bold text-uppercase">Stack y herramientas</h2>
-        <p class="mt-3 mb-0">Linux · Bash · Python · SQL · PostgreSQL · HTML · CSS · JavaScript · Git · GitHub · Jekyll · Hugo · Excel · Microsoft Office</p>
-    </div>
-</section>
-
-<section id="Proyectos" class="py-5">
-    <div class="text-center">
-        <h1 class="fw-bold text-center text-uppercase mt-2 text-white">Proyectos</h1>
-        <hr class="bg-white opacity-100 mx-auto w-25">
-        <p class="text-white-50 mt-3">Proyectos web y de automatización. Código disponible en <a class="text-white" href="https://github.com/mrivaslezama" target="_blank" rel="noopener">github.com/mrivaslezama</a>.</p>
-    </div>
-    <div class="container">
-        <div class="row">
-            <div class="col-12 col-sm-4 my-3">
-               <div class="card border-0 h-100">
-                    <img src="assets/img/meet_coffee.png" class="card-img-top" alt="Proyecto Meet & Coffee">
-                    <div class="card-body">
-                        <h4 class="card-title">Meet &amp; Coffee</h4>
-                        <p class="card-text fw-light">Sitio de charlas tecnológicas. HTML, CSS y Bootstrap.</p>
-                        <a class="btn btn-sm btn-outline-dark" href="https://github.com/mrivaslezama" target="_blank" rel="noopener">Código</a>
-                    </div>
-               </div>
-            </div>
-            <div class="col-12 col-sm-4 my-3">
-               <div class="card border-0 h-100">
-                    <img src="assets/img/iguana_page.png" class="card-img-top" alt="Proyecto Iguana Page">
-                    <div class="card-body">
-                        <h4 class="card-title">Iguana Page</h4>
-                        <p class="card-text fw-light">Sitio informativo ambiental. HTML, CSS y diseño responsivo.</p>
-                        <a class="btn btn-sm btn-outline-dark" href="https://github.com/mrivaslezama" target="_blank" rel="noopener">Código</a>
-                    </div>
-               </div>
-            </div>
-            <div class="col-12 col-sm-4 my-3">
-               <div class="card border-0 h-100">
-                    <img src="assets/img/suricata.png" class="card-img-top" alt="Proyecto Suricata">
-                    <div class="card-body">
-                        <h4 class="card-title">Suricata</h4>
-                        <p class="card-text fw-light">Sitio de restaurante con carta y reservas. HTML y CSS.</p>
-                        <a class="btn btn-sm btn-outline-dark" href="https://github.com/mrivaslezama" target="_blank" rel="noopener">Código</a>
-                    </div>
-               </div>
-            </div>
-            <div class="col-12 col-sm-4 my-3">
-               <div class="card border-0 h-100">
-                    <img src="assets/img/cuppon.png" class="card-img-top" alt="Proyecto Cuppon">
-                    <div class="card-body">
-                        <h4 class="card-title">Cuppon</h4>
-                        <p class="card-text fw-light">Sitio de ofertas y promociones. JavaScript y Bootstrap.</p>
-                        <a class="btn btn-sm btn-outline-dark" href="https://github.com/mrivaslezama" target="_blank" rel="noopener">Código</a>
-                    </div>
-               </div>
-            </div>
-            <div class="col-12 col-sm-4 my-3">
-               <div class="card border-0 h-100">
-                    <img src="assets/img/ricomida.png" class="card-img-top" alt="Proyecto Ricomida">
-                    <div class="card-body">
-                        <h4 class="card-title">Ricomida</h4>
-                        <p class="card-text fw-light">Sitio de recetas con diseño responsivo. HTML, CSS y JS.</p>
-                        <a class="btn btn-sm btn-outline-dark" href="https://github.com/mrivaslezama" target="_blank" rel="noopener">Código</a>
-                    </div>
-               </div>
-            </div>
-            <div class="col-12 col-sm-4 my-3">
-               <div class="card border-0 h-100">
-                    <img src="assets/img/tuferrexpress.png" class="card-img-top" alt="Proyecto Tuferrexpress">
-                    <div class="card-body">
-                        <h4 class="card-title">Base de datos de inventario</h4>
-                        <p class="card-text fw-light">Diseño SQL/PostgreSQL para control de stock en ferretería.</p>
-                        <a class="btn btn-sm btn-outline-dark" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener">Ver en el CV</a>
-                    </div>
-               </div>
-            </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener noreferrer">Descargar CV</a>
+          <a class="button button-ghost" href="#proyectos">Ver proyectos</a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/miguel-rivas-6839b421/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
-    </div>
-</section>
+        <p class="hero-meta">La Serena, Chile · Remoto · Español nativo · Inglés C2</p>
+      </div>
+    </section>
 
-<section id="Contacto" class="container text-center py-5">
-    <div class="mb-4">
-        <h1 class="fw-bold text-uppercase">Contacto</h1>
-        <hr class="opacity-100 mx-auto w-25">
-    </div>
-    <p class="fs-5">¿Conversamos de una oportunidad? Escríbeme o conéctate por LinkedIn.</p>
-    <div class="d-flex flex-wrap justify-content-center gap-2 my-4">
-        <a class="btn btn-dark" href="mailto:mrivaslezama@gmail.com"><i class="fa-solid fa-envelope me-2"></i>Email</a>
-        <a class="btn btn-outline-dark" href="https://www.linkedin.com/in/miguel-rivas-6839b421/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin me-2"></i>LinkedIn</a>
-        <a class="btn btn-outline-dark" href="https://github.com/mrivaslezama" target="_blank" rel="noopener"><i class="fa-brands fa-github me-2"></i>GitHub</a>
-        <a class="btn btn-outline-dark" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf me-2"></i>CV</a>
-    </div>
-    <p class="text-muted">O deja tus datos en el <a href="https://docs.google.com/forms/d/e/1FAIpQLSchJ_ijvl5u84o4cHrR1SaSUoe1OvybMw2zqBN1Cp8ZRmOyaA/viewform?embedded=true" target="_blank" rel="noopener">formulario de contacto</a>.</p>
-</section>
-
-<footer id="Footer" class="text-center text-white py-5">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-12 col-sm-6">
-          <h2 class="fw-bold text-uppercase">Miguel Rivas</h2>
-          <p class="mb-0">Bilingual Admin &amp; IT Support · La Serena, Chile</p>
+    <section id="perfil" class="section section-light" aria-labelledby="perfil-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Perfil</p>
+          <h2 id="perfil-title">Operación confiable, soporte técnico y comunicación bilingüe</h2>
+          <p class="section-intro">Perfil híbrido que combina disciplina administrativa, atención a personas y herramientas técnicas aplicadas a procesos reales.</p>
         </div>
-        <div class="col-12 col-sm-6">
-            <a href="https://github.com/mrivaslezama" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github fa-2x mx-2"></i></a>
-            <a href="https://www.linkedin.com/in/miguel-rivas-6839b421/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-2x mx-2"></i></a>
-            <a href="mailto:mrivaslezama@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope fa-2x mx-2"></i></a>
+        <div class="profile-grid">
+          <div class="profile-copy">
+            <p>Profesional bilingüe, español nativo e inglés C2, con más de 8 años de experiencia en compras, inventario, documentación y atención a clientes y proveedores. Trabajo a diario con Linux, Python, SQL y Git; diseñé una base de datos PostgreSQL para control de inventario, completé un bootcamp de Ruby on Rails y publiqué proyectos web.</p>
+            <p>Busco roles de <strong>soporte TI bilingüe</strong>, <strong>asistente ejecutivo u operaciones</strong>, <strong>administrador Linux junior</strong> o <strong>QA automation assistant</strong>, donde la disciplina de procesos y la documentación sean tan importantes como la tecnología.</p>
+          </div>
+          <aside class="facts" aria-label="Datos destacados">
+            <div class="fact"><strong>8+</strong><span>años en operación y administración</span></div>
+            <div class="fact"><strong>C2</strong><span>inglés certificado EF SET</span></div>
+            <div class="fact"><strong>SQL</strong><span>PostgreSQL para inventario</span></div>
+            <div class="fact"><strong>100%</strong><span>remoto y orientado a procesos</span></div>
+          </aside>
         </div>
       </div>
-    </div>
-</footer>
+    </section>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <section id="habilidades" class="section section-white" aria-labelledby="habilidades-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Habilidades</p>
+          <h2 id="habilidades-title">Lo que aporto desde el primer día</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Administración y operaciones</h3>
+            <p>Compras, inventario, órdenes de compra, rendiciones, documentación comercial, Excel y Microsoft Office.</p>
+            <ul class="tag-list"><li>Procesos</li><li>Inventario</li><li>Excel</li><li>Documentación</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3>Soporte IT y desarrollo</h3>
+            <p>Linux CLI, Bash, Python, SQL/PostgreSQL, HTML, CSS, JavaScript, Git, GitHub, Jekyll y Hugo.</p>
+            <ul class="tag-list"><li>Linux</li><li>Python</li><li>SQL</li><li>Git</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3>Comunicación bilingüe</h3>
+            <p>Español nativo e inglés C2 para atención a clientes, proveedores, documentación y equipos remotos.</p>
+            <ul class="tag-list"><li>Español</li><li>English</li><li>Remote work</li><li>Service desk</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section section-light" aria-labelledby="experiencia-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Experiencia</p>
+          <h2 id="experiencia-title">Trayectoria</h2>
+          <p class="section-intro">Experiencia combinada en administración, logística comercial y bases de datos aplicadas.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-meta"><span>2021 – 2022</span><span>La Serena, Chile</span></div>
+            <div class="timeline-card">
+              <h3>Asistente Administrativo – Vendedor</h3>
+              <p class="company">Ferretería Tuferrexpress</p>
+              <ul>
+                <li>Diseñé y mantuve una base de datos SQL/PostgreSQL para inventario, centralizando registros de stock.</li>
+                <li>Atención a clientes y proveedores en español e inglés.</li>
+                <li>Gestión administrativa, ventas y seguimiento de documentación comercial.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-meta"><span>2019 – 2021</span><span>Región Metropolitana, Chile</span></div>
+            <div class="timeline-card">
+              <h3>Vendedor – Reponedor</h3>
+              <p class="company">Easy</p>
+              <ul>
+                <li>Corte y medición de paneles según especificaciones del cliente.</li>
+                <li>Lectura e interpretación de órdenes y planos de proyecto.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-meta"><span>2014 – 2018</span><span>Venezuela</span></div>
+            <div class="timeline-card">
+              <h3>Encargado de Compras</h3>
+              <p class="company">Hospital Central “Dr. Pedro Emilio Carrillo”</p>
+              <ul>
+                <li>Gestión de compras e inventario, análisis de precios y órdenes de compra.</li>
+                <li>Seguimiento con proveedores y elaboración de informes de servicio.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-meta"><span>2011 – 2012</span><span>Caracas, Venezuela</span></div>
+            <div class="timeline-card">
+              <h3>Asistente Administrativo de Planificación</h3>
+              <p class="company">UNES</p>
+              <ul>
+                <li>Seguimiento de actividades académicas y rendiciones de cuenta.</li>
+                <li>Gestión de órdenes de compra y solicitudes de adquisición.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion" class="section section-white" aria-labelledby="formacion-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Formación</p>
+          <h2 id="formacion-title">Educación y certificaciones</h2>
+        </div>
+        <div class="education-grid">
+          <article class="info-card">
+            <h3>Educación</h3>
+            <dl>
+              <dt>Estudios de maestría en Recursos Humanos</dt>
+              <dd>2017 – 2026 · Cursos completados, sin título.</dd>
+              <dt>Licenciado en Ciencias Políticas y Administrativas</dt>
+              <dd>2007 · Venezuela.</dd>
+            </dl>
+          </article>
+          <article class="info-card">
+            <h3>Certificaciones</h3>
+            <ul class="check-list">
+              <li>Arch Linux desde Cero · S4vitar, 2026.</li>
+              <li>Ruby on Rails · Talento Digital para Chile, 2025.</li>
+              <li>Inglés C2 · EF SET, 2023.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section section-dark" aria-labelledby="proyectos-title">
+      <div class="container">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">Portafolio</p>
+          <h2 id="proyectos-title">Proyectos seleccionados</h2>
+          <p class="section-intro">Sites y herramientas desarrolladas para practicar y aplicar tecnologías web, datos y documentación.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="assets/img/meet_coffee.webp" width="500" height="300" loading="lazy" decoding="async" alt="Captura del proyecto Meet & Coffee">
+            <div class="project-body">
+              <h3>Meet &amp; Coffee</h3>
+              <p>Sitio de charlas tecnológicas con diseño responsivo.</p>
+              <ul class="tag-list"><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+              <a href="https://github.com/mrivaslezama" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/img/iguana_page.webp" width="500" height="300" loading="lazy" decoding="async" alt="Captura del proyecto Iguana Page">
+            <div class="project-body">
+              <h3>Iguana Page</h3>
+              <p>Sitio informativo ambiental con navegación responsiva.</p>
+              <ul class="tag-list"><li>HTML</li><li>CSS</li><li>Responsive</li></ul>
+              <a href="https://github.com/mrivaslezama" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/img/suricata.webp" width="500" height="300" loading="lazy" decoding="async" alt="Captura del proyecto Suricata">
+            <div class="project-body">
+              <h3>Suricata</h3>
+              <p>Sitio de restaurante con carta, reservas y diseño adaptable.</p>
+              <ul class="tag-list"><li>HTML</li><li>CSS</li><li>UI</li></ul>
+              <a href="https://github.com/mrivaslezama" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/img/cuppon.webp" width="500" height="300" loading="lazy" decoding="async" alt="Captura del proyecto Cuppon">
+            <div class="project-body">
+              <h3>Cuppon</h3>
+              <p>Sitio de ofertas y promociones con interacción en JavaScript.</p>
+              <ul class="tag-list"><li>JavaScript</li><li>Bootstrap</li><li>DOM</li></ul>
+              <a href="https://github.com/mrivaslezama" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/img/ricomida.webp" width="500" height="300" loading="lazy" decoding="async" alt="Captura del proyecto Ricomida">
+            <div class="project-body">
+              <h3>Ricomida</h3>
+              <p>Sitio de recetas con diseño responsivo y contenido bilingüe.</p>
+              <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a href="https://github.com/mrivaslezama" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/img/tuferrexpress.webp" width="744" height="549" loading="lazy" decoding="async" alt="Captura del proyecto de base de datos de inventario Tuferrexpress">
+            <div class="project-body">
+              <h3>Base de datos de inventario</h3>
+              <p>Diseño SQL/PostgreSQL para control de stock en ferretería.</p>
+              <ul class="tag-list"><li>SQL</li><li>PostgreSQL</li><li>Inventario</li></ul>
+              <a href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener noreferrer">Ver en el CV <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section-light" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Contacto</p>
+            <h2 id="contacto-title">¿Conversamos de una oportunidad?</h2>
+            <p class="contact-copy">Estoy disponible para roles remotos o híbridos en soporte IT bilingüe, operaciones y administración.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:mrivaslezama@gmail.com">Enviar email</a>
+            <a class="button button-outline" href="https://www.linkedin.com/in/miguel-rivas-6839b421/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="button button-outline" href="https://github.com/mrivaslezama" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="button button-outline" href="assets/cv/cvmiguelrivas.pdf" target="_blank" rel="noopener noreferrer">CV PDF</a>
+          </div>
+        </div>
+        <p class="contact-note">También puedes dejar tus datos en el <a href="https://docs.google.com/forms/d/e/1FAIpQLSchJ_ijvl5u84o4cHrR1SaSUoe1OvybMw2zqBN1Cp8ZRmOyaA/viewform?embedded=true" target="_blank" rel="noopener noreferrer">formulario de contacto</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Miguel Rivas Lezama · La Serena, Chile</p>
+      <p>Bilingual Admin &amp; IT Support · Linux · Python · SQL · Web</p>
+    </div>
+  </footer>
 </body>
 </html>
